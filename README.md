@@ -1,6 +1,6 @@
 # Passwall
 [![visitor badge](https://img.shields.io/badge/Chat%20on-Telegram-blue.svg)](https://t.me/AmirHosseinTSL) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-# How to install Passwall + Xray & Sing-Box on openwrt
+# How to install Passwall + Xray & Sing-Box on OpenWrt 25.x / 24.x / 23.x / 22.x
 
 
 
