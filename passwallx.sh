@@ -31,7 +31,7 @@ echo -e "${YELLOW}
 |  _  |  _  |   __|   __| | | |  _  |  |  |  |   
 |   __|     |__   |__   | | | |     |  |__|  |__ 
 |__|  |__|__|_____|_____|_____|__|__|_____|_____|
-                                                
+           ( OpenWrt 25.x Supported )
 ${NC}"
 EPOL=`cat /tmp/sysinfo/model`
 echo " - Model : $EPOL"
